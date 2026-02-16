@@ -1,0 +1,23 @@
+{
+  "name": "affiliate-hub",
+  "version": "1.0.0",
+  "description": "A beautiful, curated directory of tech tools and SaaS products with affiliate links",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "deploy": "git push origin main"
+  },
+  "keywords": [
+    "affiliate",
+    "tools",
+    "saas",
+    "recommendations",
+    "tech"
+  ],
+  "author": "AffiliateHub",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/affiliate-hub.git"
+  }
+}
